@@ -1,0 +1,14 @@
+@import 'tailwindcss';
+/* Safe custom helpers */
+  
+  .flex-center {
+  @apply flex justify-center items-center;
+}
+
+.orange_gradient {
+  background: linear-gradient(to right, #f97316, #facc15);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+
